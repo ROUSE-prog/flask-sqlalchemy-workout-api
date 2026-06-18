@@ -6,4 +6,4 @@ instance/
 .venv/
 app.db
 migrations/
-Pipfile.lock
+Pipfile.lock.DS_Store
